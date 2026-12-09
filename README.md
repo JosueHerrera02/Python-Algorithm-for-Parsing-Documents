@@ -109,6 +109,8 @@ print(text)
 
 ---
 
+### Full Algorithm Code <a href="//imgur.com/a/arMXv4q">here</a>
+
 ## Summary
 
 This Python script demonstrates how to manage an IP allow list by reading data from a file, converting the data into a list, removing unauthorized IP addresses, converting the updated list back into a string, and rewriting the file with the revised information. This automation helps maintain accurate access control records while reducing the risk of manual errors.
