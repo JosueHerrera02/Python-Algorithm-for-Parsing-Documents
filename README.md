@@ -1,4 +1,5 @@
 # Project Description
+### Portfolio Project by Josue Samuel Herrera Vargas 
 
 ## Scenario
 
@@ -113,4 +114,4 @@ print(text)
 
 ## Summary
 
-This Python script demonstrates how to manage an IP allow list by reading data from a file, converting the data into a list, removing unauthorized IP addresses, converting the updated list back into a string, and rewriting the file with the revised information. This automation helps maintain accurate access control records while reducing the risk of manual errors.
+This Python script demonstrates how to manage an IP allow list by reading data from a file, converting the data into a list, removing unauthorized IP addresses, converting the updated list back into a string, and rewriting the file with the revised information. This automation helps maintain accurate access control records while reducing the risk of manual errors. This project relates to cybersecurity as it automates the management of an IP allow list, which is a security control used to restrict access to trusted users, devices, or networks. The script reads a file containing authorized IP addresses, compares them against a list of IP addresses that should no longer have access, removes any matching entries, and updates the allow list with the revised information. By automating this process, the script helps maintain accurate access controls, reduces the risk of unauthorized access, minimizes human error, and supports network security best practices by ensuring that only approved IP addresses remain authorized to access protected resources.
